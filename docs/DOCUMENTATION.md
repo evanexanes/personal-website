@@ -49,3 +49,4 @@ The pictures under `wp-content/uploads/` are WebP files named after the original
 | 11/10/2026 | Converted images to WebP | EPPE |
 | 12/04/2026 | Removed phone and address | EPPE |
 | 12/04/2026 | Practice site content clean-up | EPPE |
+| 12/04/2026 | Updated Lighthouse numbers | EPPE |
