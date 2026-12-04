@@ -59,7 +59,7 @@ Each exported page opens with a documentation header (program name, description,
 GitHub Pages cannot run PHP, so anything that needs the WordPress server does not work in this copy. The Hire Me form sends through Web3Forms instead of Contact Form 7. Search needs WordPress and says so when used.
 
 ## License
-WordPress, the theme and the plugins are each released under the GNU General Public License, version 2 or later or version 3, as each one states. This repository as a whole is released under the [GNU General Public License, version 3](LICENSE), which all of them allow. The sample text and pictures are placeholder content for a practice build.
+WordPress, the theme and the plugins are each released under the GNU General Public License, version 2 or later or version 3, as each one states. This repository as a whole is released under the [GNU General Public License, version 3](LICENSE), which all of them allow. The text and pictures are demonstration content for a practice build.
 
 ## Author
 **Evan Prens P. Exanes** · [GitHub](https://github.com/evanexanes) · [Portfolio](https://evanexanes.github.io/) · [Contact](https://evanexanes.github.io/07-contact.html)

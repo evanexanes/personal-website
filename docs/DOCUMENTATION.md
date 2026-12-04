@@ -23,13 +23,10 @@ These are third-party WordPress files under their own GPL licences and are not e
 ## Pages
 
 Every page below opens with a documentation header: program name, description, author and a
-history table. 4 pages.
+history table. 1 page.
 
 | File | Page title |
 |---|---|
-| `author/evan/index.html` | evan |
-| `category/uncategorized/index.html` | Uncategorized |
-| `hello-world/index.html` | Hello world! |
 | `index.html` | Evan Exanes |
 
 ## Changing the site
@@ -51,3 +48,4 @@ The pictures under `wp-content/uploads/` are WebP files named after the original
 | 11/10/2026 | Added file headers and docs | EPPE |
 | 11/10/2026 | Converted images to WebP | EPPE |
 | 12/04/2026 | Removed phone and address | EPPE |
+| 12/04/2026 | Practice site content clean-up | EPPE |
