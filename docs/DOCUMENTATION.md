@@ -50,3 +50,4 @@ The pictures under `wp-content/uploads/` are WebP files named after the original
 | 12/04/2026 | Removed phone and address | EPPE |
 | 12/04/2026 | Practice site content clean-up | EPPE |
 | 12/04/2026 | Updated Lighthouse numbers | EPPE |
+| 12/08/2026 | Author text states the title | EPPE |
